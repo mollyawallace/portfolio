@@ -1,0 +1,162 @@
+/* Base styles */
+body {
+  margin: 0;
+  font-family: "Cormorant Garamond", sans-serif;
+  color: #1C1C1C;
+  background-color: #fdfdfd;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Cormorant Garamond", sans-serif;
+  margin: 0 0 0.5em;
+}
+
+
+h1 {
+  font-size: 4rem;
+  font-weight: 600;
+  color: #1C1C1C;
+}
+
+h2 {
+  font-size: rem;
+  color: #1C1C1C;
+  font-weight: 400;
+}
+
+h3 {
+  font-size: 3rem;
+  margin-bottom: 0.5em;
+  color: #1C1C1C;
+}
+
+h4 {
+  font-size: 1.7rem;
+  margin-bottom: 0.3em;
+  color: #1C1C1C;
+}
+
+
+h6 {
+  font-size: 1.05rem;
+  font-weight: normal;
+  color: #1C1C1C;
+  border: solid #1C1C1C;
+  padding: 15px;
+  margin-top: 0.1;
+}
+
+/* Navigation */
+.nav {
+  background: #fdfdfd;
+  padding: 1em 2em;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #828127;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 2em;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #1C1C1C;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+
+
+/* Hero section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4em 2em;
+  background: #fdfdfd;
+  border-bottom: #828127 solid 1px;
+}
+
+.headshot {
+  border-radius: 50%;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  margin-right: 2em;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+/* Section layout */
+.section {
+  padding: 4em 4em; /* wider side padding for left margin */
+  max-width: 1100px;
+  margin: 0 auto;
+  border-bottom: 1px solid #828127;
+}
+
+.subsection {
+  margin-bottom: 2em;
+}
+
+
+
+/* Card layout for portfolio items */
+.card-grid {
+  display: flex;
+  gap: 5em;
+  flex-wrap: wrap;
+  justify-content: flex-start; /* align cards to the left */
+  margin-top: 1em;
+}
+
+.card {
+  flex: 0 1 320px; /* allows cards to sit side-by-side */
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+  padding: 8px;
+  border: solid #828127 2px; 
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card img {
+  width: 100%;
+  height: px;
+  object-fit: cover;
+  display: block;
+}
+
+.button {
+  border: 1px #1C1C1C; 
+  padding: 10px; 
+  border-radius: 8px;
+  color: black; 
+  background-color: #cfce91; 
+  font-weight: bold;
+  text-transform: uppercase;  
+}
+
+.button:hover {
+  background-color: #828127;
+  color: white;
+}
+
+.card-text {
+  color: black;
+}
